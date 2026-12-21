@@ -29,7 +29,7 @@ const PENGATURAN = {
   zoomAwal: 8,
   zoomSaatDipilih: 10,
   radiusTerkecil: 4,    // piksel, untuk nilai 1
-  radiusTerbesar: 15,   // piksel, untuk nilai terbesar pada data
+  radiusTerbesar: 20,   // piksel, untuk nilai terbesar pada data
   // Warna tiap kategori. Kategori yang tidak terdaftar memakai warnaLain.
   warnaKategori: {
     'Kabupaten': '#d95f02',
